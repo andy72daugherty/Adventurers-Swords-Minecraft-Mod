@@ -19,18 +19,6 @@ All swords have a **35% chance** to generate in their respective structure chest
 
 ---
 
-## Installation
-
-1. Make sure you have **Minecraft 1.20.1** and **Minecraft Forge** installed.
-2. Download the latest `adventurersswords-1.20.1.jar` file.
-3. Place the `.jar` file into your Minecraft `mods` folder:
-   * **Windows:** `%appdata%\.minecraft\mods`
-   * **macOS:** `~/Library/Application Support/minecraft/mods`
-   * **Linux:** `~/.minecraft/mods`
-4. Launch Minecraft using your Forge 1.20.1 profile.
-
----
-
 ## Compatibility & Modpacks
 
 * **Safe for existing worlds:** Does not alter world generation or overwrite vanilla loot tables, so it can be added to ongoing playthroughs. Only newly generated/unopened chests will roll for the new swords.
